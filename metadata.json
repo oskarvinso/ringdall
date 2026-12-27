@@ -1,0 +1,6 @@
+{
+  "name": "RINGFALL",
+  "description": "A Halo 2-inspired 3D WebGL sci-fi shooter with WebSocket multiplayer, a 3-chapter History campaign mode, and native Xbox 360 Wireless Adapter (045e:0719) controller support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
